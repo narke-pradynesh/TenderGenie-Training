@@ -33,8 +33,8 @@ def create_inventory(input_file: Path, output_file:Path):
             extract_content_from_pdf(pdf_path, output)
 
 def main():
-    input_file = Path("input_pdfs")
-    output_file = Path("output_inventory.jsonl")
+    input_file = Path("inputs/input_pdfs")
+    output_file = Path("outputs/output_inventory.jsonl")
     create_inventory(input_file, output_file)
 
 if __name__ == "__main__":
