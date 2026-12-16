@@ -1,0 +1,6 @@
+torch
+pymupdf
+matplotlib
+numpy
+pandas
+torchvision
