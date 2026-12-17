@@ -13,6 +13,6 @@ RUN useradd --create-home --shell /bin/bash  appuser
 
 RUN chown -R appuser:appuser /app
 USER appuser
-EXPOSE 8001
+EXPOSE 8000
 
-CMD ["uvicorn", "task3.api:app", "--reload", "--host", "127.0.0.1", "--port", "8001"]
+CMD ["uvicorn", "task3.api:app", "--host", "0.0.0.0", "--port", "8000"]
