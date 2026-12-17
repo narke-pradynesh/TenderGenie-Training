@@ -1,0 +1,6 @@
+.venv
+__pycache__
+*.pyc
+.git
+.env
+task3/checkpoint.pt
