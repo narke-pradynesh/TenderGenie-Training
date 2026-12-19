@@ -7,3 +7,5 @@ python-multipart
 matplotlib
 numpy
 pandas
+transformers
+accelerate

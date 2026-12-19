@@ -1,0 +1,72 @@
+Requirements:
+- Preserve the original reading order.
+- Preserve visible text as accurately as possible.
+- Do not summarize.
+- Do not interpret the content.
+- Preserve headings.
+- Preserve paragraphs.
+- Preserve numbered lists.
+- Preserve bullet lists.
+- Preserve tables when possible.
+- Do not output coordinates.
+- Do not output bounding boxes.
+- Do not describe the image.
+- Return only the Markdown transcription.
+
+Additional Specification Parameters:
+- Name: Dental X - Ray Machine (V2) (1 pieces)
+- Specification Parameter: 220-240 V, 50 Hz, Single Phase
+- Specification Parameter: DC Current: 220-240 V, 50 Hz
+- Specification Parameter: TOTAL FILTRATION AND INHERENT FILTRATION
+- Specification Parameter: RGV/X-RAY FILM COMPATIBLE
+- Specification Parameter: Reporting/Officer
+- Specification Parameter: Machine (V2)
+- Specification Parameter: 15
+- Specification Parameter: 2 effective from 16-09-2026
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter: 25%
+- Specification Parameter: 15
+- Specification Parameter:
