@@ -6,7 +6,7 @@ from sentence_transformers import CrossEncoder
 CHUNKS_FILE = Path("data/chunks.jsonl")
 QUESTIONS_FILE = Path("data/questions.jsonl")
 SPLIT_FILE = Path("data/split.json")
-RESULT_FILE = Path("data/baseline_results.json") 
+RESULT_FILE = Path("outputs/baseline_results.json") 
 
 MODEL_NAME = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 
