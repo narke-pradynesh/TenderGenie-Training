@@ -53,3 +53,26 @@ def extract_tender(pdf_path: Path, tender_id: str):
                     "end_word": chunk["end_word"]
                 })
     return records
+
+def main():
+
+    input_dir = Path("data/tenders")
+    output_path = Path("data/chunks,jsonl")
+
+    with output_path.open('w', encoding="utf-8") as output:
+        for pdf_path in sorted(input_dir.glob("*.pdf")):
+            tender_id = pdf_path.stem
+            print(f"Processing {tender_id}..")
+
+            chunks = extract_tender(pdf_path, tender_id)
+
+            for chunk in chunks:
+                output.write(
+                    json.dumps(
+                        chunk,
+                        ensure_ascii=False
+                    ) + "\n"
+                )
+
+if __name__ == "__main__":
+    main()
