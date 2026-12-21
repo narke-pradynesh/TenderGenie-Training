@@ -10,3 +10,4 @@ pandas
 transformers
 accelerate
 pymupdf
+sentence-transformers
