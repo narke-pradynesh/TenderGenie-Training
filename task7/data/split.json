@@ -1,0 +1,16 @@
+{
+  "train_tenders": [
+    "Tender1-GeM-Bidding-10155748",
+    "Tender2-GeM-Bidding-10072177",
+    "Tender3-GeM-Bidding-8760191",
+    "Tender4-GeM-Bidding-10210700",
+    "Tender5-GeM-Bidding-9989383",
+    "Tender6-GeM-Bidding-9938821",
+    "Tender7-GeM-Bidding-9873514"
+  ],
+  "test_tenders": [
+    "Tender8-GeM-Bidding-10137955",
+    "Tender9-GeM-Bidding-9912110",
+    "Tender10-GeM-Bidding-10140195"
+  ]
+}
