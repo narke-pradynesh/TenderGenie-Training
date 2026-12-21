@@ -1,9 +1,9 @@
 {
   "model": "models/finetuned_cross_encoder",
   "test_tenders": [
-    "Tender10-GeM-Bidding-10140195",
     "Tender8-GeM-Bidding-10137955",
-    "Tender9-GeM-Bidding-9912110"
+    "Tender9-GeM-Bidding-9912110",
+    "Tender10-GeM-Bidding-10140195"
   ],
   "metrics": {
     "Recall@5": 0.8888888888888888,
