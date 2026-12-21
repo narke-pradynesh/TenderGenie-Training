@@ -1,9 +1,16 @@
 from pathlib import Path
 import json
 import pymupdf
+import re
 
 CHUNK_SIZE = 300
 OVERLAP = 50
+
+def clean_text(text: str) -> str:
+    text = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]", "", text)
+    text = re.sub(r"\s+", " ", text)
+
+    return text.strip()
 
 def chunk_text(text: str, chunk_size: int = 300, overlap: int = 50):
     words = text.split()
@@ -33,6 +40,7 @@ def extract_tender(pdf_path: Path, tender_id: str):
     with pymupdf.open(pdf_path) as pdf:
         for page_number, page in enumerate(pdf, start=1):
             text = page.get_text("text")
+            text = clean_text(text)
 
             if not text:
                 continue
