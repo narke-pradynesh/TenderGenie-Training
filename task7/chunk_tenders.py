@@ -27,3 +27,29 @@ def chunk_text(text: str, chunk_size: int = 300, overlap: int = 50):
 
         start = end - overlap
     return chunks
+
+def extract_tender(pdf_path: Path, tender_id: str):
+    records = []
+    with pymupdf.open(pdf_path) as pdf:
+        for page_number, page in enumerate(pdf, start=1):
+            text = page.get_text("text")
+
+            if not text:
+                continue
+
+            chunks = chunk_text( 
+                text,
+                chunk_size=CHUNK_SIZE,
+                overlap=OVERLAP                
+            )
+
+            for chunk_number, chunk in enumerate(chunks, start=1):
+                records.append({
+                    "chunk_id": f"{tender_id}_p{page_number}_c{chunk_number}",
+                    "tender_id": tender_id,
+                    "page": page_number,
+                    "text": chunk["text"],
+                    "start_word": chunk["start_word"],
+                    "end_word": chunk["end_word"]
+                })
+    return records
