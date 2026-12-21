@@ -11,3 +11,4 @@ transformers
 accelerate
 pymupdf
 sentence-transformers
+datasets
