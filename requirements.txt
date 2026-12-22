@@ -12,3 +12,6 @@ accelerate
 pymupdf
 sentence-transformers
 datasets
+trl
+peft
+bitsandbytes
