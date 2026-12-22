@@ -118,12 +118,12 @@ def main():
     )
 
     trainer = Trainer(
-        model=model,
-        args=training_args,
-        train_dataset=dataset["train"],
-        eval_dataset=dataset["validation"],
-        tokenizer=tokenizer,
-        data_collator=data_collator,
+      model=model,
+      args=training_args,
+      train_dataset=dataset["train"],
+      eval_dataset=dataset["validation"],
+      processing_class=tokenizer,
+      data_collator=data_collator,
     )
 
     if torch.cuda.is_available():
