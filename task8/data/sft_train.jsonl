@@ -1,0 +1,100 @@
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 27-11-2026 09:00:00", "output": "27-11-2026 09:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 28-11-2026 09:00:00", "output": "28-11-2026 09:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Air Force", "output": "Indian Air Force"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Dental X - Ray Machine (V2) (Q2)", "output": "Dental X - Ray Machine (V2) (Q2)"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8265318", "output": "GEM/2026/B/8265318"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 19-11-2026", "output": "19-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 04-12-2026 14:00:00", "output": "04-12-2026 14:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 05-12-2026 14:00:00", "output": "05-12-2026 14:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Army", "output": "Indian Army"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Ear drop waintool", "output": "Ear drop waintool"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8192951", "output": "GEM/2026/B/8192951"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 13-11-2026", "output": "13-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 19-01-2026 20:00:00", "output": "19-01-2026 20:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 19-01-2026 20:30:00", "output": "19-01-2026 20:30:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Home Affairs", "output": "Ministry Of Home Affairs"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Central Police Organisation", "output": "Central Police Organisation"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Delhi Police", "output": "Delhi Police"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Implementation of Hardware based Security Operation Centre Solution", "output": "Implementation of Hardware based Security Operation Centre Solution"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2025/B/7042119", "output": "GEM/2025/B/7042119"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 29-12-2025", "output": "29-12-2025"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 05-12-2026 12:00:00", "output": "05-12-2026 12:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 06-12-2026 12:00:00", "output": "06-12-2026 12:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Army", "output": "Indian Army"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: 7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification (Q3)", "output": "7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification (Q3)"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8312690", "output": "GEM/2026/B/8312690"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 27-11-2026", "output": "27-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 19-11-2026 11:00:00", "output": "19-11-2026 11:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 20-11-2026 11:00:00", "output": "20-11-2026 11:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 120 (Days)", "output": "120 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Navy", "output": "Indian Navy"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Custom Bid for Services - 1", "output": "Custom Bid for Services - 1"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8120473", "output": "GEM/2026/B/8120473"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 29-10-2026", "output": "29-10-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 08-10-2026 11:00:00", "output": "08-10-2026 11:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 09-10-2026 11:00:00", "output": "09-10-2026 11:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Army", "output": "Indian Army"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Spinal Needle Conforming to IS 7350 (Q2)", "output": "Spinal Needle Conforming to IS 7350 (Q2)"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8076694", "output": "GEM/2026/B/8076694"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 24-09-2026", "output": "24-09-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 20-10-2026 09:00:00", "output": "20-10-2026 09:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 21-10-2026 09:00:00", "output": "21-10-2026 09:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Navy", "output": "Indian Navy"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Supply and Fitment of Pressure Vessel", "output": "Supply and Fitment of Pressure Vessel"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8019769", "output": "GEM/2026/B/8019769"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 29-09-2026", "output": "29-09-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 16-11-2026 16:00:00", "output": "16-11-2026 16:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 17-11-2026 16:00:00", "output": "17-11-2026 16:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 90 (Days)", "output": "90 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Heavy Industries And Public Enterprises", "output": "Ministry Of Heavy Industries And Public Enterprises"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Heavy Industry", "output": "Department Of Heavy Industry"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Bharat Heavy Electricals Limited (bhel)", "output": "Bharat Heavy Electricals Limited (bhel)"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: HEATER TER. BOX TO DRG. NO. 14022440001, VAR 02, REV 10.", "output": "HEATER TER. BOX TO DRG. NO. 14022440001, VAR 02, REV 10."}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8250030", "output": "GEM/2026/B/8250030"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 06-11-2026", "output": "06-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 15-10-2026 14:00:00", "output": "15-10-2026 14:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 16-10-2026 14:00:00", "output": "16-10-2026 14:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Army", "output": "Indian Army"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: Med Rg Aerial Security System", "output": "Med Rg Aerial Security System"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8053352", "output": "GEM/2026/B/8053352"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 24-09-2026", "output": "24-09-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 27-11-2026 20:00:00", "output": "27-11-2026 20:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 28-11-2026 20:00:00", "output": "28-11-2026 20:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Home Affairs", "output": "Ministry Of Home Affairs"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Central Armed Police Forces", "output": "Central Armed Police Forces"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indo Tibetan Border Police (itbp)", "output": "Indo Tibetan Border Police (itbp)"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: MTB CYCLE", "output": "MTB CYCLE"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8251977", "output": "GEM/2026/B/8251977"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 06-11-2026", "output": "06-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}

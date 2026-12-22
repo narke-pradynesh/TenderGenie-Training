@@ -1,0 +1,20 @@
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 16-11-2026 16:00:00", "output": "16-11-2026 16:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 17-11-2026 16:00:00", "output": "17-11-2026 16:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 90 (Days)", "output": "90 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Heavy Industries And Public Enterprises", "output": "Ministry Of Heavy Industries And Public Enterprises"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Heavy Industry", "output": "Department Of Heavy Industry"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Bharat Heavy Electricals Limited (bhel)", "output": "Bharat Heavy Electricals Limited (bhel)"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: HEATER TER. BOX TO DRG. NO. 14022440001, VAR 02, REV 10.", "output": "HEATER TER. BOX TO DRG. NO. 14022440001, VAR 02, REV 10."}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8250030", "output": "GEM/2026/B/8250030"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 06-11-2026", "output": "06-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
+{"instruction": "Extract the bid end date and time from this text.", "input": "Bid End Date/Time: 05-12-2026 12:00:00", "output": "05-12-2026 12:00:00"}
+{"instruction": "Extract the bid opening date and time from this text.", "input": "Bid Opening Date/Time: 06-12-2026 12:00:00", "output": "06-12-2026 12:00:00"}
+{"instruction": "Extract the bid offer validity from this text.", "input": "Bid Offer Validity (From End Date): 180 (Days)", "output": "180 (Days)"}
+{"instruction": "Extract the ministry or state name from this text.", "input": "Ministry/State Name: Ministry Of Defence", "output": "Ministry Of Defence"}
+{"instruction": "Extract the department name from this text.", "input": "Department Name: Department Of Military Affairs", "output": "Department Of Military Affairs"}
+{"instruction": "Extract the organisation name from this text.", "input": "Organisation Name: Indian Army", "output": "Indian Army"}
+{"instruction": "Extract the first item listed under Item Category from this text.", "input": "Item Category: 7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification (Q3)", "output": "7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification (Q3)"}
+{"instruction": "Extract the bid number from this text.", "input": "Bid Number: GEM/2026/B/8312690", "output": "GEM/2026/B/8312690"}
+{"instruction": "Extract the tender document date from this text.", "input": "Dated: 27-11-2026", "output": "27-11-2026"}
+{"instruction": "Extract the type of bid from this text.", "input": "Type of Bid: Two Packet Bid", "output": "Two Packet Bid"}
