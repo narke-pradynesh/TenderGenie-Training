@@ -10,7 +10,7 @@ from model_configuration import MODEL_NAME, SEED, set_seed
 
 TEST_FILE = Path("data/extraction_test.jsonl")
 
-LORA_MODEL_DIR = Path("models/lora_8a")
+LORA_MODEL_DIR = Path("models/lora_8b")
 
 RESULT_FILE = Path("results/extraction_evaluation.json")
 
