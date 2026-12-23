@@ -1,0 +1,501 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "test_file": "data/extraction_test.jsonl",
+  "num_examples": 10,
+  "base": {
+    "field_exact_match": {
+      "tender_number": 1.0,
+      "bid_end_date": 0.7,
+      "emd_amount": 0.5,
+      "organisation": 0.8
+    },
+    "overall_exact_match": 0.3,
+    "schema_valid_rate": 1.0
+  },
+  "lora": {
+    "field_exact_match": {
+      "tender_number": 1.0,
+      "bid_end_date": 1.0,
+      "emd_amount": 1.0,
+      "organisation": 0.7
+    },
+    "overall_exact_match": 0.7,
+    "schema_valid_rate": 1.0
+  },
+  "improvement": {
+    "field_exact_match": {
+      "tender_number": 0.0,
+      "bid_end_date": 0.30000000000000004,
+      "emd_amount": 0.5,
+      "organisation": -0.10000000000000009
+    },
+    "overall_exact_match": 0.39999999999999997
+  },
+  "predictions": {
+    "base": [
+      {
+        "id": "Tender9_example1",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": 997750,
+          "organisation": "Indian Army"
+        },
+        "raw_output": "```json\n{\n  \"tender_number\": \"GEM/2026/B/8053352\",\n  \"bid_end_date\": \"15-10-2026 14:00:00\",\n  \"emd_amount\": 997750,\n  \"organisation\": \"Indian Army\"\n}\n```",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example2",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "2026-10-15",
+          "emd_amount": 997750,
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8053352\",\n  \"bid_end_date\": \"2026-10-15\",\n  \"emd_amount\": 997750,\n  \"organisation\": \"Indian Army\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": false,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example3",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": 997750,
+          "organisation": "Indian Army"
+        },
+        "raw_output": "```json\n{\n  \"tender_number\": \"GEM/2026/B/8053352\",\n  \"bid_end_date\": \"15-10-2026 14:00:00\",\n  \"emd_amount\": 997750,\n  \"organisation\": \"Indian Army\"\n}\n```",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example4",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "2026-10-15T14:00:00",
+          "emd_amount": 997750,
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8053352\",\n  \"bid_end_date\": \"2026-10-15T14:00:00\",\n  \"emd_amount\": 997750,\n  \"organisation\": \"Indian Army\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": false,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example5",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": 997750,
+          "organisation": "Indian Army"
+        },
+        "raw_output": "```json\n{\n  \"tender_number\": \"GEM/2026/B/8053352\",\n  \"bid_end_date\": \"15-10-2026 14:00:00\",\n  \"emd_amount\": 997750,\n  \"organisation\": \"Indian Army\"\n}\n```",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example1",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "raw_output": "```json\n{\n  \"tender_number\": \"GEM/2026/B/8251977\",\n  \"bid_end_date\": \"27-11-2026 20:00:00\",\n  \"emd_amount\": \"\",\n  \"organisation\": \"Indo Tibetan Border Police (itbp)\"\n}\n```",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": false,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example2",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "2026-11-27",
+          "emd_amount": null,
+          "organisation": "Indo Tibetan Border Police"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8251977\",\n  \"bid_end_date\": \"2026-11-27\",\n  \"emd_amount\": null,\n  \"organisation\": \"Indo Tibetan Border Police\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": false,
+          "emd_amount": false,
+          "organisation": false
+        }
+      },
+      {
+        "id": "Tender10_example3",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8251977\",\n  \"bid_end_date\": \"27-11-2026 20:00:00\",\n  \"emd_amount\": \"\",\n  \"organisation\": \"Indo Tibetan Border Police (itbp)\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": false,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example4",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": null,
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "raw_output": "{\n  \"tender_number\": \"GEM/2026/B/8251977\",\n  \"bid_end_date\": \"27-11-2026 20:00:00\",\n  \"emd_amount\": null,\n  \"organisation\": \"Indo Tibetan Border Police (itbp)\"\n}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": false,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example5",
+        "model": "base",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "",
+          "organisation": "Indo Tibetan Border Police"
+        },
+        "raw_output": "```json\n{\n  \"tender_number\": \"GEM/2026/B/8251977\",\n  \"bid_end_date\": \"27-11-2026 20:00:00\",\n  \"emd_amount\": \"\",\n  \"organisation\": \"Indo Tibetan Border Police\"\n}\n```",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": false,
+          "organisation": false
+        }
+      }
+    ],
+    "lora": [
+      {
+        "id": "Tender9_example1",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8053352\",\"bid_end_date\":\"15-10-2026 14:00:00\",\"emd_amount\":\"997750\",\"organisation\":\"Indian Army\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example2",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8053352\",\"bid_end_date\":\"15-10-2026 14:00:00\",\"emd_amount\":\"997750\",\"organisation\":\"Indian Army\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example3",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8053352\",\"bid_end_date\":\"15-10-2026 14:00:00\",\"emd_amount\":\"997750\",\"organisation\":\"Indian Army\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example4",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8053352\",\"bid_end_date\":\"15-10-2026 14:00:00\",\"emd_amount\":\"997750\",\"organisation\":\"Indian Army\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender9_example5",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8053352",
+          "bid_end_date": "15-10-2026 14:00:00",
+          "emd_amount": "997750",
+          "organisation": "Indian Army"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8053352\",\"bid_end_date\":\"15-10-2026 14:00:00\",\"emd_amount\":\"997750\",\"organisation\":\"Indian Army\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example1",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8251977\",\"bid_end_date\":\"27-11-2026 20:00:00\",\"emd_amount\":\"Not Required\",\"organisation\":\"Indo Tibetan Border Police (itbp)\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example2",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8251977\",\"bid_end_date\":\"27-11-2026 20:00:00\",\"emd_amount\":\"Not Required\",\"organisation\":\"Indo Tibetan Border Police\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": false
+        }
+      },
+      {
+        "id": "Tender10_example3",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8251977\",\"bid_end_date\":\"27-11-2026 20:00:00\",\"emd_amount\":\"Not Required\",\"organisation\":\"Indo Tibetan Border Police (itbp)\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": true
+        }
+      },
+      {
+        "id": "Tender10_example4",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8251977\",\"bid_end_date\":\"27-11-2026 20:00:00\",\"emd_amount\":\"Not Required\",\"organisation\":\"Indo Tibetan Border Police\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": false
+        }
+      },
+      {
+        "id": "Tender10_example5",
+        "model": "lora",
+        "expected": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police (itbp)"
+        },
+        "prediction": {
+          "tender_number": "GEM/2026/B/8251977",
+          "bid_end_date": "27-11-2026 20:00:00",
+          "emd_amount": "Not Required",
+          "organisation": "Indo Tibetan Border Police"
+        },
+        "raw_output": "{\"tender_number\":\"GEM/2026/B/8251977\",\"bid_end_date\":\"27-11-2026 20:00:00\",\"emd_amount\":\"Not Required\",\"organisation\":\"Indo Tibetan Border Police\"}",
+        "field_correct": {
+          "tender_number": true,
+          "bid_end_date": true,
+          "emd_amount": true,
+          "organisation": false
+        }
+      }
+    ]
+  },
+  "seed": 42
+}
