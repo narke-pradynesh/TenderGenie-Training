@@ -431,6 +431,7 @@ def main():
         ),
         max_steps=MAX_STEPS,
         beta=BETA,
+        reward_weights=[0.20, 0.20, 0.60],
         bf16=use_bf16,
         fp16=use_fp16,
         gradient_checkpointing=True,
