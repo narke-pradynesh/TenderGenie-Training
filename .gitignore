@@ -2,3 +2,4 @@
 task7/models
 task8/models
 task9/models
+*/__pycache__/
