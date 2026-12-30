@@ -10,7 +10,7 @@ from torchvision import datasets
 from torchvision.transforms import v2
 import matplotlib.pyplot as plt
 from pathlib import Path
-
+from model import CNN
 
 BATCH_SIZE = 64
 EPOCHS = 10
